@@ -1,4 +1,5 @@
-images:
-  - name: ivolve-frontend
-    newName: <account>.dkr.ecr.us-east-1.amazonaws.com/ivolve-frontend
-    newTag: 9-c1713b9          # <- change this to another tag you have pushed
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - deployment.yaml
